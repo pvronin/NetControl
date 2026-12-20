@@ -4,4 +4,6 @@ publish/
 .vs/
 *.user
 *.suo
-*.log
+
+native/*.dll
+native/*.sys
